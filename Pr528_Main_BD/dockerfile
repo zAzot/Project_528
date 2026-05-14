@@ -1,0 +1,26 @@
+FROM postgres:latest
+
+RUN apt-get update && \
+    apt-get install -y --no-install-recommends python3 python3-pip python3-psutil && \
+    rm -rf /var/lib/apt/lists/*
+
+RUN pip3 install --break-system-packages fastapi uvicorn
+
+COPY main.py /app/main.py
+
+RUN chmod +x /app/main.py
+
+RUN echo '#!/bin/bash\n\
+set -e\n\
+\n\
+cd /app\n\
+python3 /app/main.py &\n\
+PYTHON_PID=$!\n\
+\n\
+/usr/local/bin/docker-entrypoint.sh postgres &\n\
+POSTGRES_PID=$!\n\
+\n\
+wait $POSTGRES_PID\n\
+' > /docker-entrypoint-override.sh && chmod +x /docker-entrypoint-override.sh
+
+ENTRYPOINT ["/docker-entrypoint-override.sh"]

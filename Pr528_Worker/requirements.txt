@@ -1,0 +1,14 @@
+aiosqlite
+argon2-cffi
+fastapi
+psutil
+psycopg2-binary
+pydantic
+python-dotenv
+python-jose
+python-multipart
+uvicorn
+sqlalchemy
+alembic
+aiohttp
+asyncpg

@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Pr528_Worker", "Pr528_Worker\Pr528_Worker.pyproj", "{5DB5733C-66E3-4DC0-A5B3-25826F9B7E22}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Pr528_Broker", "Pr528_Broker\Pr528_Broker.pyproj", "{0A1FF2CD-B6B3-4811-B40A-E0D87A23B62C}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Pr528_Main_BD", "Pr528_Main_BD\Pr528_Main_BD.pyproj", "{8EADE562-3A06-4FF4-B164-2B5B3E32FC67}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		docker codes.txt = docker codes.txt
+		test.json = test.json
+	EndProjectSection
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "total updating center", "..\..\testing chamber 0013 project data extractor (dir tree)\total updating center\N\total updating center\total updating center.pyproj", "{D5D6485B-0134-44A3-9DAD-FB856930C09C}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Pr528_Queue_DB", "Pr528_Queue_DB\Pr528_Queue_DB.pyproj", "{5D1727F7-923B-4F26-928C-B8EAFC91657C}"
+EndProject
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Pr528_tester", "Pr528_tester\Pr528_tester.pyproj", "{E05D3867-5B54-4BA9-A4F4-6B8327048A04}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5DB5733C-66E3-4DC0-A5B3-25826F9B7E22}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5DB5733C-66E3-4DC0-A5B3-25826F9B7E22}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0A1FF2CD-B6B3-4811-B40A-E0D87A23B62C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0A1FF2CD-B6B3-4811-B40A-E0D87A23B62C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8EADE562-3A06-4FF4-B164-2B5B3E32FC67}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8EADE562-3A06-4FF4-B164-2B5B3E32FC67}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5D6485B-0134-44A3-9DAD-FB856930C09C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5D6485B-0134-44A3-9DAD-FB856930C09C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5D1727F7-923B-4F26-928C-B8EAFC91657C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5D1727F7-923B-4F26-928C-B8EAFC91657C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E05D3867-5B54-4BA9-A4F4-6B8327048A04}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E05D3867-5B54-4BA9-A4F4-6B8327048A04}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5B2AB425-FB59-48D5-94F7-3E7A9809F7D4}
+	EndGlobalSection
+EndGlobal

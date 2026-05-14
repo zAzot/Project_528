@@ -1,0 +1,9 @@
+
+main_db
+docker rm -f pr528-main-db-container 2>$null; docker build -t pr528-main-db .; if ($?) { docker run -d --name pr528-main-db-container -e POSTGRES_USER=admin -e POSTGRES_PASSWORD=admin123 -e POSTGRES_DB=mydb -p 8002:8002 pr528-main-db }
+
+worker
+docker rm -f pr528-worker-container 2>$null; docker build -t pr528-worker .; if ($?) { docker run -d --name pr528-worker-container -p 8001:8001 --env-file .env pr528-worker }
+
+queue-db
+docker rm -f pr528-queue-db-container 2>$null; docker build -t pr528-queue-db .; if ($?) { docker run -d --name pr528-queue-db-container -p 8003:8003 -e TOKEN_TTL_SECONDS=3600 pr528-queue-db }
